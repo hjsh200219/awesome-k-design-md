@@ -14,7 +14,8 @@
 ### Primary
 
 ```
-Blue 500 (Primary):    #3182F6
+Toss Blue (Primary):   #0064FF
+Blue 500:              #3182F6
 Blue 600:              #1B64DA
 Blue 700:              #1957C2
 ```

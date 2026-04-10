@@ -87,6 +87,17 @@ cp design-md/toss/DESIGN.md ./DESIGN.md
 2. 위 구조를 따라 작성
 3. PR 제출
 
+## 공식 디자인 시스템 참조
+
+| 서비스 | 공식 문서 | 비고 |
+|--------|-----------|------|
+| 토스 | [TDS Mobile](https://tossmini-docs.toss.im/tds-mobile/) / [Brand](https://brand.toss.im/) | 공개 |
+| 당근 | [Seed Design](https://seed-design.io/) / [GitHub](https://github.com/daangn/seed-design) | 공개 (오픈소스) |
+| 배달의민족 | [폰트](https://www.woowahan.com/fonts) | 디자인 시스템 비공개 |
+| 카카오 | [Login Design Guide](https://developers.kakao.com/docs/latest/ko/kakaologin/design-guide) | 내부 전용 (Kale) |
+| 네이버 | [Brand Guide](https://www.navercorp.com/company/brandGuide) | 내부 전용 |
+| 쿠팡 | - | 비공개 |
+
 ## 라이선스
 
 MIT

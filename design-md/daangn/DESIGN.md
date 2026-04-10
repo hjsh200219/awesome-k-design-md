@@ -14,7 +14,7 @@
 ### Primary
 
 ```
-Carrot 500 (Primary):  #FF6F0F
+Carrot 500 (Primary):  #FF7E36
 Carrot 600:            #F05705
 Carrot 700:            #CC4700
 Carrot 400:            #FF9E66

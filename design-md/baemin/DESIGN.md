@@ -14,9 +14,9 @@
 ### Primary
 
 ```
-Mint (Primary):        #2AC1BC
+Mint (Primary):        #5EBEBB
 Mint Light:            #0CEFD3
-Mint Dark:             #1FA8A4
+Mint Dark:             #2AC1BC
 ```
 
 ### Semantic

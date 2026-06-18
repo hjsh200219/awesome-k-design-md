@@ -18,49 +18,14 @@ cp design-md/toss/DESIGN.md ./DESIGN.md
 
 ## 디자인 시스템 목록
 
-### 금융/핀테크
-
-| 서비스 | 설명 | DESIGN.md |
-|--------|------|-----------|
-| [토스](https://toss.im) | 금융 슈퍼앱. 미니멀하고 직관적인 UI | [DESIGN.md](design-md/toss/DESIGN.md) |
-| [카카오뱅크](https://kakaobank.com) | 모바일 은행. 따뜻한 노란색 기반 | [DESIGN.md](design-md/kakaobank/DESIGN.md) |
-| [카카오페이](https://kakaopay.com) | 간편 결제 | [DESIGN.md](design-md/kakaopay/DESIGN.md) |
-
-### 이커머스/커머스
-
-| 서비스 | 설명 | DESIGN.md |
-|--------|------|-----------|
-| [쿠팡](https://coupang.com) | 로켓배송 이커머스 | [DESIGN.md](design-md/coupang/DESIGN.md) |
-| [배달의민족](https://baemin.com) | 배달 플랫폼. 한나체 등 독자 브랜딩 | [DESIGN.md](design-md/baemin/DESIGN.md) |
-| [당근](https://daangn.com) | 로컬 중고거래/커뮤니티 | [DESIGN.md](design-md/daangn/DESIGN.md) |
-| [무신사](https://musinsa.com) | 패션 플랫폼 | [DESIGN.md](design-md/musinsa/DESIGN.md) |
-
-### 포털/슈퍼앱
-
-| 서비스 | 설명 | DESIGN.md |
-|--------|------|-----------|
-| [네이버](https://naver.com) | 한국 최대 포털. 그린 컬러 시스템 | [DESIGN.md](design-md/naver/DESIGN.md) |
-| [카카오](https://kakaocorp.com) | 카카오 브랜드 시스템 | [DESIGN.md](design-md/kakao/DESIGN.md) |
-
-### 생산성/SaaS
-
-| 서비스 | 설명 | DESIGN.md |
-|--------|------|-----------|
-| [채널톡](https://channel.io) | 고객 소통 플랫폼 | [DESIGN.md](design-md/channel-talk/DESIGN.md) |
-| [플렉스](https://flex.team) | HR/급여 SaaS | [DESIGN.md](design-md/flex/DESIGN.md) |
-
-### 모빌리티
-
-| 서비스 | 설명 | DESIGN.md |
-|--------|------|-----------|
-| [쏘카](https://socar.kr) | 카셰어링 | [DESIGN.md](design-md/socar/DESIGN.md) |
-
-### 콘텐츠/미디어
-
-| 서비스 | 설명 | DESIGN.md |
-|--------|------|-----------|
-| [왓챠](https://watcha.com) | OTT 스트리밍 | [DESIGN.md](design-md/watcha/DESIGN.md) |
-| [밀리의서재](https://millie.co.kr) | 독서 구독 | [DESIGN.md](design-md/millie/DESIGN.md) |
+| 서비스 | 카테고리 | 설명 | DESIGN.md |
+|--------|----------|------|-----------|
+| [토스](https://toss.im) | 금융/핀테크 | 금융 슈퍼앱. 미니멀하고 직관적인 UI | [DESIGN.md](design-md/toss/DESIGN.md) |
+| [쿠팡](https://coupang.com) | 이커머스 | 로켓배송 이커머스 | [DESIGN.md](design-md/coupang/DESIGN.md) |
+| [배달의민족](https://baemin.com) | 이커머스 | 배달 플랫폼. 한나체 등 독자 브랜딩 | [DESIGN.md](design-md/baemin/DESIGN.md) |
+| [당근](https://daangn.com) | 이커머스 | 로컬 중고거래/커뮤니티 | [DESIGN.md](design-md/daangn/DESIGN.md) |
+| [네이버](https://naver.com) | 포털/슈퍼앱 | 한국 최대 포털. 그린 컬러 시스템 | [DESIGN.md](design-md/naver/DESIGN.md) |
+| [카카오](https://kakaocorp.com) | 포털/슈퍼앱 | 카카오 브랜드 시스템 | [DESIGN.md](design-md/kakao/DESIGN.md) |
 
 ## DESIGN.md 구조
 
